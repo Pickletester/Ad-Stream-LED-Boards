@@ -1,10 +1,6 @@
 {
   "ads": [
     {
-      "file": "Applebox.jpg",
-      "until": "2026-11-01"
-    },
-    {
       "file": "Comcast.jpg"
     },
     {
@@ -96,10 +92,7 @@
     },
     {
       "rotate": true,
-      "files": [
-        "Jason 7.jpg",
-        "Jason 7.jpg"
-      ]
+      "files": []
     },
     {
       "file": "SunChevy.jpg"
@@ -123,17 +116,7 @@
       "file": "Verner.jpg"
     },
     {
-      "file": "CourtCam Banner 845x314 State Championships@1x.jpg",
-      "from": "2026-11-11",
-      "until": "2026-11-16"
-    },
-    {
-      "file": "CourtCam Ad 845x314.jpg",
-      "duration": 20
-    },
-    {
-      "file": "CourtCam Golden Ticket 845x314.jpg",
-      "duration": 20
+      "file": "Jason 04.jpg"
     }
   ]
 }
