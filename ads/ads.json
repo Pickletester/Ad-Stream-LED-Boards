@@ -1,6 +1,11 @@
 {
   "ads": [
     {
+      "file": "Countdown_TODAY_karaoke-night_2026-12-11.png",
+      "from": "2026-12-11",
+      "until": "2026-12-11"
+    },
+    {
       "file": "Countdown_TOMORROW_karaoke-night_2026-12-11.png",
       "from": "2026-12-10",
       "until": "2026-12-10"
