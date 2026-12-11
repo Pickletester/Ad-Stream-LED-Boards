@@ -120,7 +120,8 @@
       "file": "bar.jpg"
     },
     {
-      "file": "Verner.jpg"
+      "file": "Verner.jpg",
+      "until": "2027-02-28"
     },
     {
       "file": "Jason 04.jpg"
