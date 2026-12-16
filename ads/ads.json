@@ -119,7 +119,11 @@
       "until": "2027-02-28"
     },
     {
-      "file": "Jason 04.jpg"
+      "rotate": true,
+      "files": [
+        "Jason 6.jpg",
+        "Jason 7.jpg"
+      ]
     }
   ]
 }
